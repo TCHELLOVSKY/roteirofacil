@@ -1,0 +1,18 @@
+{
+  "background_color": "#f4f7fa",
+  "theme_color": "#123b5d",
+  "name": "ROTEIROFACIL",
+  "scope": "./",
+  "start_url": "./index.html",
+  "icons": [
+    {
+      "type": "image/svg+xml",
+      "purpose": "any maskable",
+      "sizes": "any",
+      "src": "icon.svg"
+    }
+  ],
+  "description": "Gramadoflix, calendário e planejamento completo da viagem em um só app.",
+  "short_name": "ROTEIROFACIL",
+  "display": "standalone"
+}
