@@ -1,0 +1,4 @@
+ROTEIROFACILV2 — MARCO 07 — BOTÕES DOS CARTÕES LEGÍVEIS
+
+Parte do Marco 06. Os botões Card e Auto agora usam fundos escuros, texto claro e bordas visíveis; no foco ou hover recebem destaque verde-lima.
+Os cartões retráteis seguem fechados ao abrir Completo, e os Marcos anteriores permanecem preservados.

@@ -1,0 +1,7 @@
+ROTEIROFACILV2 — MARCO 06 — COMPLETO COM CARTÕES FECHADOS
+
+Parte do Marco 05, mantém a barra de controles fixa acima do calendário, o destaque dos filtros ativos, o contraste dos textos e os dados importados.
+O botão Completo agora mostra todos os dias com os cartões retráteis fechados; o usuário abre apenas os cartões que quiser consultar.
+O cache do PWA foi versionado para esta correção.
+
+Marcos anteriores preservados: 01, 02 Premium, 03 Dados Importados, 04 Roteiro/Calendário/Contraste e 05 Barra Fixa/Leitura.

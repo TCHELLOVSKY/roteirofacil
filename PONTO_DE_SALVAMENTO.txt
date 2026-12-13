@@ -1,6 +1,6 @@
-PONTO DE SALVAMENTO: FACILITAVIAGEM_BASE2
-Criado em 2026-12-11.
+PONTO DE SALVAMENTO ATUAL: MARCO 13 — DIAS EM SANFONA
+Criado em 2026-12-12.
 
-Cópia integral dos arquivos-fonte e de configuração do app no momento do checkpoint.
-Para voltar a este ponto, restaure os arquivos desta pasta para a pasta do projeto.
-Inclui index.html, manifest.json, sw.js, sync.js, config.js, icon.svg, SETUP_SUPABASE.sql e GUIA_PROXIMA_ETAPA.txt.
+Ao abrir um card retrátil de dia no Roteiro, os demais cards abertos são fechados automaticamente.
+O arquivo ROTEIROFACILV2-MARCO-13-DIAS-EM-SANFONA.zip contém esta versão integral do app.
+Os marcos anteriores permanecem preservados em outputs.

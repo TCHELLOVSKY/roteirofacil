@@ -1,0 +1,5 @@
+MARCO 12 — EXCLUSÃO CONTÍNUA NA SELEÇÃO DO DIA
+
+Ao remover um card da “SELEÇÃO DO DIA”, a tela preserva o dia aberto e a posição de rolagem. A posição horizontal do carrossel também é mantida quando ainda há cards, permitindo continuar removendo itens sem reabrir o dia.
+
+O Marco 11 e os marcos anteriores foram preservados.

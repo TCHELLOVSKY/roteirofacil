@@ -1,0 +1,7 @@
+ROTEIROFACILV2 — MARCO 03 — DADOS IMPORTADOS
+
+Marco 03 parte do visual premium do Marco 02 e inclui a carga inicial do backup FACILITAVIAGEM fornecido em 12/12/2026.
+Inclui 110 itens de roteiro, cartões de dia, configurações e cores da paleta.
+Na primeira abertura, os dados são mesclados uma única vez com registros locais, usando os IDs para evitar duplicatas e mantendo a cópia local quando houver conflito.
+
+Marco 02 (visual premium sem esta carga de dados) continua preservado em ROTEIROFACILV2-MARCO-02-PREMIUM.zip.

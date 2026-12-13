@@ -1,0 +1,7 @@
+MARCO 10 — DIA DA SEMANA E CONTEXTO DA CIDADE
+
+No seletor aberto pela estrela, a data de cada dia agora inclui a inicial do dia da semana (D, S, T, Q, Q, S ou S).
+
+Depois de escolher um dia, o seletor fecha e a tela permanece na cidade e na lista de atrações. A seleção continua salva no dia correspondente do Roteiro.
+
+O Marco 09 e os marcos anteriores foram preservados.

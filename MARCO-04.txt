@@ -1,0 +1,7 @@
+ROTEIROFACILV2 — MARCO 04 — ROTEIRO, CALENDÁRIO E CONTRASTE
+
+Parte do Marco 03 (visual premium com dados importados).
+Inclui o botão Completo para exibir todos os dias, seleção de uma data do calendário para filtrar e abrir apenas a programação correspondente, e contraste automático no texto dos cartões de dia.
+O cache do PWA foi versionado para distribuir esta atualização.
+
+Marcos anteriores preservados: Marco 01, Marco 02 Premium e Marco 03 Dados Importados.

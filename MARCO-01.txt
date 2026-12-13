@@ -1,0 +1,5 @@
+ROTEIROFACILV1 — MARCO 01
+
+Versão de referência solicitada em 12/12/2026.
+Para voltar a este marco, restaure a pasta completa ROTEIROFACILV1 ou o ZIP ROTEIROFACILV1-MARCO-01.zip.
+O app usa um único index.html; o catálogo Gramadoflix está integrado diretamente à aba Início.

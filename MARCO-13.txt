@@ -1,0 +1,5 @@
+MARCO 13 — DIAS EM SANFONA
+
+Na aba Roteiro, abrir um card retrátil fecha automaticamente qualquer outro dia que estivesse aberto.
+
+O Marco 12 e os marcos anteriores foram preservados.

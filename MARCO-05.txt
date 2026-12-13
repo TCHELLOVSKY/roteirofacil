@@ -1,0 +1,7 @@
+ROTEIROFACILV2 — MARCO 05 — BARRA FIXA E LEITURA
+
+Parte do Marco 04 e mantém os dados importados.
+Os controles Completo, Acrescentar Dia, pesquisa e filtros agora ficam acima do calendário em uma barra aderente durante a rolagem. O filtro selecionado e o modo Completo têm destaque verde-lima. Os textos dos cartões de dia usam cores com contraste sobre o fundo escuro premium.
+O cache do PWA foi versionado para esta atualização.
+
+Marcos anteriores preservados: 01, 02 Premium, 03 Dados Importados e 04 Roteiro/Calendário/Contraste.

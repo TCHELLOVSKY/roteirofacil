@@ -1,0 +1,7 @@
+MARCO 09 — SELEÇÃO DO DIA
+
+Adicionada estrela nos cards de experiência do Gramadoflix, abaixo do coração de favoritos. A estrela abre a escolha de um dia existente; caso não haja dias, permite acrescentar o primeiro dia e retorna à escolha após salvar.
+
+Os cards escolhidos ficam salvos no registro do dia e são exibidos na seção “SELEÇÃO DO DIA”, abaixo dos controles de exclusão, em um carrossel horizontal. É possível remover um card dessa seleção sem apagar o registro original do Gramadoflix.
+
+Os marcos anteriores foram preservados.

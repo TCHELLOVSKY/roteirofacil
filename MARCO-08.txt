@@ -1,0 +1,4 @@
+ROTEIROFACILV2 — MARCO 08 — COR DO EDITOR APLICADA AO CARTÃO
+
+Parte do Marco 07 e mantém a legibilidade dos botões e dos textos.
+A cor salva em Personalizar card do Dia agora é aplicada ao fundo do cartão correspondente. A fonte é validada contra a cor realmente escolhida, usando texto claro ou escuro para manter o contraste.

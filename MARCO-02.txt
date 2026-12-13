@@ -1,0 +1,8 @@
+ROTEIROFACILV2 — MARCO 02 — VISUAL PREMIUM
+
+Checkpoint restaurável da versão integrada do ROTEIROFACIL.
+A identidade visual do GRAMADOFLIX foi aplicada às telas de planejamento: fundo escuro, painéis em verde profundo, tipografia clara e destaques verde-lima.
+A navegação, o calendário do Roteiro e a seleção de cidades foram conferidos no navegador.
+
+Arquivo de restauração: ROTEIROFACILV2-MARCO-02-PREMIUM.zip
+Marco anterior preservado: ROTEIROFACILV1-MARCO-01.zip

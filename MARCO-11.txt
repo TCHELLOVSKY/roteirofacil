@@ -1,0 +1,5 @@
+MARCO 11 — ESTRELA DE ITEM SELECIONADO
+
+A estrela do card de atração fica preenchida, iluminada em verde-lima e com brilho quando o card está associado a pelo menos um dia do roteiro. O estado é sincronizado com os cartões dos dias, permanece após recarregar e é removido quando a última associação deixa de existir.
+
+O Marco 10 e os marcos anteriores foram preservados.
