@@ -1,6 +1,6 @@
-PONTO DE SALVAMENTO ATUAL: MARCO 13 — DIAS EM SANFONA
-Criado em 2026-12-12.
+PONTO DE SALVAMENTO ATUAL: MARCO 17 — REDUÇÃO DO ESPAÇO DO BANNER
+Criado em 2026-12-13.
 
-Ao abrir um card retrátil de dia no Roteiro, os demais cards abertos são fechados automaticamente.
-O arquivo ROTEIROFACILV2-MARCO-13-DIAS-EM-SANFONA.zip contém esta versão integral do app.
+Banner inicial mais baixo e menor espaçamento antes do catálogo para aproximar os botões da seção “DESCUBRA A SERRA”.
+O arquivo ROTEIROFACILV2-MARCO-17-ESPACO-BANNER-MENOR.zip contém esta versão integral do app.
 Os marcos anteriores permanecem preservados em outputs.

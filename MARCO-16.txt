@@ -1,0 +1,5 @@
+MARCO 16 — REMOÇÃO DAS CHAMADAS DO BANNER
+
+Removidos do banner os textos “Curadoria local para aproveitar cada minuto” e “QUATRO DESTINOS · SERRA GAÚCHA”, junto com seus estilos dedicados.
+
+O Marco 15 e os marcos anteriores foram preservados.

@@ -1,0 +1,5 @@
+MARCO 14 — CORREÇÃO DO CSS EXIBIDO NA PÁGINA
+
+Movida para dentro do bloco <style> a regra responsiva do cabeçalho do Roteiro que estava após o fechamento da tag. O código CSS deixa de aparecer como texto acima do app.
+
+O Marco 13 e os marcos anteriores foram preservados.

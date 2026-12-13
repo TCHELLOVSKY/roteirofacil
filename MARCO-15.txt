@@ -1,0 +1,5 @@
+MARCO 15 — REMOÇÃO DA FAIXA DE APRESENTAÇÃO
+
+Removida a faixa abaixo do banner inicial com “A sua viagem começa aqui”, “Escolha uma cidade para começar” e a chamada sobre os quatro destinos. O botão secundário do banner agora leva diretamente ao catálogo e se chama “Ver cidades”.
+
+O Marco 14 e os marcos anteriores foram preservados.

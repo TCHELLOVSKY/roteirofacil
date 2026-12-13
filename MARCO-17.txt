@@ -1,0 +1,5 @@
+MARCO 17 — REDUÇÃO DO ESPAÇO ANTES DO CATÁLOGO
+
+Reduzida a altura do banner inicial e o espaçamento superior do catálogo, aproximando os botões “Explorar experiências” e “Ver cidades” do título “DESCUBRA A SERRA”, em desktop e celular.
+
+O Marco 16 e os marcos anteriores foram preservados.
