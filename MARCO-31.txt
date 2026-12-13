@@ -1,0 +1,5 @@
+MARCO 31 — NUMERAÇÃO EM TODAS AS PÁGINAS IMPRESSAS
+
+A numeração foi movida para a margem inferior própria de cada página A4, usando a caixa de rodapé da regra @page para exibir “Página” e o número correspondente em cada página.
+
+Marco 30 e marcos anteriores preservados.

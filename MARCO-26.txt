@@ -1,0 +1,5 @@
+MARCO 26 — CONTRASTE DO BOTÃO DE IMAGEM
+
+A cor da fonte do botão “Escolher arquivo”, abaixo da imagem do item do roteiro, foi ajustada para branco.
+
+O Marco 25 e os marcos anteriores foram preservados.

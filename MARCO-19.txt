@@ -1,0 +1,5 @@
+MARCO 19 — CATÁLOGO INICIAL MAIS COMPACTO
+
+Mantidos os botões “Explorar experiências” e “Ver cidades” e a busca do catálogo. Removidos o contador “04 cidades para descobrir” e os títulos “DESCUBRA A SERRA” / “Explore por cidade” entre o banner e a busca. Reduzidos também a altura do banner e o espaçamento acima da busca.
+
+O Marco 18 e os marcos anteriores foram preservados.

@@ -1,0 +1,5 @@
+MARCO 23 — HORÁRIOS NOS CARDS DA SELEÇÃO DO DIA
+
+Os textos dos detalhes do item no roteiro agora usam fonte preta sobre fundo claro. Cada card em “SELEÇÃO DO DIA” tem um controle para escolher seu horário; ao escolher, o app cria ou atualiza o item correspondente no roteiro, usando o nome como título e a imagem do card nos detalhes. A programação mantém a ordenação cronológica e o item criado mostra seus detalhes abertos.
+
+O Marco 22 e os marcos anteriores foram preservados.

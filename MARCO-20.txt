@@ -1,0 +1,5 @@
+MARCO 20 — APROXIMAÇÃO DOS BOTÕES E DA BUSCA
+
+O banner inicial agora acompanha a altura do seu conteúdo, com margem inferior reduzida, e o catálogo tem menos margem superior. Os botões e a barra de busca ficam mais próximos em telas grandes e celulares.
+
+O Marco 19 e os marcos anteriores foram preservados.

@@ -1,6 +1,6 @@
-PONTO DE SALVAMENTO ATUAL: MARCO 17 — REDUÇÃO DO ESPAÇO DO BANNER
+PONTO DE SALVAMENTO ATUAL: MARCO 31 — NUMERAÇÃO DAS PÁGINAS
 Criado em 2026-12-13.
 
-Banner inicial mais baixo e menor espaçamento antes do catálogo para aproximar os botões da seção “DESCUBRA A SERRA”.
-O arquivo ROTEIROFACILV2-MARCO-17-ESPACO-BANNER-MENOR.zip contém esta versão integral do app.
-Os marcos anteriores permanecem preservados em outputs.
+O relatório A4 imprime “Página” e o número correspondente na margem inferior de cada página.
+O arquivo ROTEIROFACILV2-MARCO-31-NUMERACAO-PAGINAS.zip contém a versão integral do app.
+Marcos anteriores preservados.

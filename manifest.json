@@ -1,7 +1,7 @@
 {
   "background_color": "#f4f7fa",
   "theme_color": "#123b5d",
-  "name": "ROTEIROFACILV2",
+  "name": "VIAGEMFLIX",
   "scope": "./",
   "start_url": "./index.html",
   "icons": [
@@ -12,7 +12,7 @@
       "src": "icon.svg"
     }
   ],
-  "description": "Gramadoflix como estrutura principal, com roteiro e ferramentas de viagem integrados.",
-  "short_name": "ROTEIROFACILV2",
+  "description": "Guia de viagem com cidades, experiências, roteiro e ferramentas integradas.",
+  "short_name": "VIAGEMFLIX",
   "display": "standalone"
 }

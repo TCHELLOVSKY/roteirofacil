@@ -1,0 +1,5 @@
+MARCO 25 — TROCA DE IMAGEM NO ITEM DO ROTEIRO
+
+Adicionado “Escolher arquivo” abaixo da imagem nos detalhes retráteis de cada item. A imagem selecionada altera apenas o campo de imagem do item no roteiro e não altera o card original da cidade nem sua imagem na “SELEÇÃO DO DIA”.
+
+O Marco 24 e os marcos anteriores foram preservados.

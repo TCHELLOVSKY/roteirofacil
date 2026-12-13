@@ -1,0 +1,5 @@
+MARCO 30 — FILTRO DE VALORES E PAGINAÇÃO NA IMPRESSÃO
+
+O relatório A4 mostra somente itens cujo valor real ou projetado seja maior que zero. As colunas “Valor real (R$)” e “Valor projetado” aparecem separadas, e os totais por categoria e dia apresentam ambos os valores. Foi incluído número de página no rodapé.
+
+Marco 29 e marcos anteriores preservados.

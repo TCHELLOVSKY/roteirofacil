@@ -1,0 +1,5 @@
+MARCO 18 — UPLOAD E BACKUP NO CABEÇALHO
+
+Incluído ao lado da busca um ícone de arquivo. Ele abre um pop-up com as opções “Exportar arquivo” e “Importar arquivo”, conectadas às funções existentes de backup JSON do app.
+
+O Marco 17 e os marcos anteriores foram preservados.

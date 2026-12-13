@@ -1,0 +1,5 @@
+MARCO 29 — IMPRESSÃO PREMIUM DO ROTEIRO
+
+Adicionado um botão redondo de impressão na barra da aba Roteiro. Ele gera uma versão premium em A4 retrato, organizada por dia, com data e dia da semana, categoria, cidade/local, nome do item, horário, custos registrados, totais diários, totais por categoria e total previsto.
+
+Marco 28 e marcos anteriores preservados.

@@ -1,0 +1,5 @@
+MARCO 28 — COBERTURA DO VÃO NO ROTEIRO
+
+Na visualização móvel, a barra fixa do Roteiro foi alinhada à base do menu superior e recebeu uma extensão de fundo opaco acima dela, cobrindo por completo a faixa onde aparecia parte de um item rosa durante a rolagem.
+
+Marco 27 e marcos anteriores preservados.

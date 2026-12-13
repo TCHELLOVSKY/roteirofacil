@@ -1,0 +1,5 @@
+MARCO 24 — CORREÇÃO DO SELETOR DE HORÁRIO
+
+O botão “Escolher horário” agora chama diretamente o seletor nativo do navegador. Se o navegador não suportar essa chamada, o campo de hora aparece como alternativa.
+
+O Marco 23 e os marcos anteriores foram preservados.

@@ -1,0 +1,5 @@
+MARCO 21 — MARCA VIAGEMFLIX E TEXTOS ATUALIZADOS
+
+Atualizado o nome do produto para VIAGEMFLIX no topo, no rodapé, nos títulos das categorias, no título do navegador e no nome do PWA. O banner agora diz “A sua viagem do seu jeito” e usa o novo texto de apresentação. A chamada final foi ajustada para “A sua viagem do seu jeito, em qualquer tela.” O rodapé exibe “© 2026 VIAGEMFLIX”.
+
+O Marco 20 e os marcos anteriores foram preservados.

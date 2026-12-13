@@ -1,0 +1,5 @@
+MARCO 27 — AJUSTE DA FAIXA FIXA DO ROTEIRO
+
+Na aba Roteiro, a barra de controles fixa foi alinhada à altura do menu superior em telas móveis. Isso remove a faixa onde os cards retráteis apareciam entre o menu e o título “Roteiro dia a dia”.
+
+Marco 26 e marcos anteriores preservados.
