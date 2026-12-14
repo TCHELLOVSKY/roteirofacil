@@ -1,0 +1,5 @@
+MARCO 34 — ESPAÇAMENTO DA LINHA DE AÇÕES
+
+Os quatro controles do item receberam larguras equilibradas conforme o conteúdo, espaçamento uniforme e alinhamento à esquerda. O botão Editar detalhes não se estica mais por toda a largura disponível. Em telas menores, os botões de texto se ajustam preservando os ícones redondos.
+
+Marco 33 e marcos anteriores preservados.

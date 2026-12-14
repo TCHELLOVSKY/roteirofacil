@@ -1,0 +1,5 @@
+MARCO 32 — AÇÕES DO HIPERLINK NOS ITENS DO ROTEIRO
+
+No conteúdo retrátil do item, os controles de imagem, detalhes e hiperlink ficam na primeira linha. Abrir link e editar link usam ícones circulares; o lápis aparece logo abaixo do ícone de hiperlink. O pop-up Editar detalhes não exibe mais o campo de link nem o seletor de imagem. A edição do link tem pop-up próprio.
+
+Marco 31 e marcos anteriores preservados.

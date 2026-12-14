@@ -1,0 +1,5 @@
+MARCO 35 — IMPRESSÃO JUNTO AOS CONTROLES DO ROTEIRO
+
+O botão de impressão foi movido para a mesma linha de Completo e + Acrescentar Dia. A busca permanece em uma linha abaixo, e os três botões têm tamanhos ajustados para caber em telas móveis.
+
+Marco 34 e marcos anteriores preservados.

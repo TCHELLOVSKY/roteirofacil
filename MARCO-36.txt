@@ -1,0 +1,5 @@
+MARCO 36 — CONTRASTE DOS RÓTULOS DE DETALHES
+
+Os rótulos acima dos campos no pop-up Detalhes do item agora aparecem em preto. O campo “Valor (R$)” foi renomeado para “Valor real (R$)”.
+
+Marco 35 e marcos anteriores preservados.

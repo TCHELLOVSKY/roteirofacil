@@ -1,6 +1,6 @@
-PONTO DE SALVAMENTO ATUAL: MARCO 31 — NUMERAÇÃO DAS PÁGINAS
-Criado em 2026-12-13.
+PONTO DE SALVAMENTO ATUAL: MARCO 36 — RÓTULOS DO ITEM
+Criado em 2026-12-14.
 
-O relatório A4 imprime “Página” e o número correspondente na margem inferior de cada página.
-O arquivo ROTEIROFACILV2-MARCO-31-NUMERACAO-PAGINAS.zip contém a versão integral do app.
+No pop-up Detalhes do item, os rótulos dos campos são pretos e o campo de valor aparece como “Valor real (R$)”.
+O arquivo ROTEIROFACILV2-MARCO-36-ROTULOS-DETALHES.zip contém a versão integral do app.
 Marcos anteriores preservados.

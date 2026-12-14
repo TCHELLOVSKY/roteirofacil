@@ -1,0 +1,5 @@
+MARCO 33 — BOTÕES DO ITEM NA MESMA LINHA
+
+Alinhados na primeira linha do retrátil os quatro controles: Escolher arquivo, Editar detalhes, Abrir link e Editar hiperlink. Os dois ícones continuam redondos e do mesmo tamanho.
+
+Marco 32 e marcos anteriores preservados.
