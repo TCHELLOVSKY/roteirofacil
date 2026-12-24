@@ -1,0 +1,3 @@
+MARCO 47 — FORMULÁRIO ÚNICO DE OFERTAS
+
+Uma oferta é adicionada por vez. As ofertas salvas aparecem na lista com botão Excluir individual.

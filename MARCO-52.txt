@@ -1,0 +1,3 @@
+MARCO 52 — LISTA DE ESTADOS
+
+O cadastro de cidades oferece os 26 estados brasileiros e o Distrito Federal em menu suspenso com nome e sigla.

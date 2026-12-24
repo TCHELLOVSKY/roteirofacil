@@ -1,0 +1,3 @@
+MARCO 50 — IMAGEM ÚNICA POR PADRÃO
+
+Cada card começa com uma imagem compartilhada entre os atalhos. O carrossel aparece quando há imagens adicionais salvas no editor de mídia. Galerias personalizadas existentes são preservadas.

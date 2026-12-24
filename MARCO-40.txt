@@ -1,0 +1,4 @@
+MARCO 40 — CADASTRO IMEDIATO DE CARDS
+
+O card é salvo antes da busca opcional de fotos. O formulário mostra mensagens de erro e duplicidade. Os cards personalizados ficam neste navegador.
+O Marco 39 e os anteriores foram preservados.

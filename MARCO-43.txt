@@ -1,0 +1,3 @@
+MARCO 43 — CONTRASTE DO LINK EDITADO
+
+O botão Link editado usa fundo azul-petróleo e texto branco. O endereço deixa de se sobrepor aos botões.

@@ -1,0 +1,4 @@
+MARCO 42 — LINK EDITADO
+
+A janela de conteúdo externo oferece um botão Link editado e um lápis para configurar o endereço oficial de cada card. O endereço é salvo neste navegador.
+Os marcos anteriores foram preservados.

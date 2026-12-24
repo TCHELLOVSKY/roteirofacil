@@ -1,0 +1,5 @@
+MARCO 38 — DESCRIÇÃO AUTOMÁTICA DOS NOVOS CARDS
+
+Ao digitar o nome de uma atração ou local no formulário de novo card, o app busca um resumo em português na Wikipédia, considerando também o local informado. A sugestão é curta, editável e vem acompanhada de link para conferência da fonte. Se não encontrar um resumo ou não houver conexão, o app informa isso e deixa a descrição para edição manual.
+
+Marco 37 e marcos anteriores preservados.

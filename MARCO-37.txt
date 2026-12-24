@@ -1,0 +1,5 @@
+MARCO 37 — CORES DAS BARRAS DO CELULAR
+
+O tema do PWA, o fundo da página e a cor de fundo de inicialização foram alinhados ao preto esverdeado do app (#101713), para que as barras de status e navegação do celular acompanhem a identidade visual.
+
+Marco 36 e marcos anteriores preservados.

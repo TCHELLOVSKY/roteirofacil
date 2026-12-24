@@ -1,0 +1,5 @@
+MARCO 39 — CORREÇÃO DO CADASTRO DE CARDS
+
+O formulário de novo card agora encontra seus campos corretamente. O card guarda a cidade selecionada, a busca é limpa após o cadastro e a cidade aberta é lembrada ao recarregar a página na mesma aba.
+
+Os cards personalizados são armazenados no navegador utilizado para criá-los. O Marco 38 e os anteriores foram preservados.

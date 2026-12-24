@@ -1,0 +1,3 @@
+MARCO 51 — REORGANIZAR CIDADES
+
+A página inicial permite reorganizar as cidades por meio de uma janela com setas. A ordem é salva neste navegador.

@@ -1,0 +1,4 @@
+MARCO 41 — CARDS COM NOMES REPETIDOS
+
+O cadastro aceita nomes repetidos, inclusive nomes de cards excluídos. Cada novo card recebe uma identificação própria para favoritos, edição, exclusão e seleção do dia.
+Os marcos anteriores foram preservados.

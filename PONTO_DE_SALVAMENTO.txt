@@ -1,6 +1,4 @@
-PONTO DE SALVAMENTO ATUAL: MARCO 36 — RÓTULOS DO ITEM
-Criado em 2026-12-14.
+MARCO 53 — + CIDADE
 
-No pop-up Detalhes do item, os rótulos dos campos são pretos e o campo de valor aparece como “Valor real (R$)”.
-O arquivo ROTEIROFACILV2-MARCO-36-ROTULOS-DETALHES.zip contém a versão integral do app.
-Marcos anteriores preservados.
+Somente o texto CARD + da página de cidades foi alterado para + CIDADE.
+Pacote ROTEIROFACILV2-MARCO-53-MAIS-CIDADE.zip
