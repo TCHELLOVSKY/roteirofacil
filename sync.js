@@ -1,12 +1,12 @@
 (function(){
   const cfg=window.APP_CONFIG||{};
   const configured=Boolean(cfg.supabaseUrl&&cfg.supabaseAnonKey&&!cfg.supabaseUrl.includes('SEU-PROJETO')&&!cfg.supabaseAnonKey.includes('SUA_CHAVE'));
-  let client=null, session=null, tripId=null, isOwner=false, syncReady=false, savingTimer=null, saveQueue=Promise.resolve(), localRevision=0, lastRemoteUpdatedAt='', offlineDirty=false;
+  let client=null, session=null, tripId=null, isOwner=false, syncReady=false, savingTimer=null, saveQueue=Promise.resolve(), localRevision=0, lastRemoteUpdatedAt='', offlineDirty=false, recoveryMode=false;
   const statusEl=()=>document.getElementById('syncStatus');
   function status(text){const el=statusEl();if(el)el.textContent=text;const pill=document.getElementById('syncPill');if(pill)pill.textContent=text.startsWith('☁')?'☁ Sincronizado':text.startsWith('⏳')?'⏳ Sincronizando':'● Dados neste aparelho'}
   function showAuthState(){
-    const auth=document.getElementById('syncAuth'), signed=document.getElementById('syncSignedIn'), create=document.getElementById('createTripBtn'), invite=document.getElementById('inviteBox'), email=document.getElementById('syncEmail');
-    if(auth)auth.hidden=Boolean(session);if(signed)signed.hidden=!session;
+    const auth=document.getElementById('syncAuth'),recovery=document.getElementById('syncRecovery'),signed=document.getElementById('syncSignedIn'),create=document.getElementById('createTripBtn'),invite=document.getElementById('inviteBox'),email=document.getElementById('syncEmail');
+    if(auth)auth.hidden=Boolean(session)||recoveryMode;if(recovery)recovery.hidden=!recoveryMode;if(signed)signed.hidden=!session||recoveryMode;
     if(email&&session)email.value=session.user.email||'';
     if(create)create.hidden=Boolean(tripId)||!session;
     if(invite)invite.hidden=!tripId||!isOwner;
@@ -14,7 +14,27 @@
   }
   function friendlyError(error){return error?.message||'Erro de conexão com o Supabase.'}
   async function signIn(){if(!client)return;const email=document.getElementById('syncEmail').value.trim(),password=document.getElementById('syncPassword').value;if(!email||!password){toast('Informe e-mail e senha.');return}status('⏳ Entrando…');const {error}=await client.auth.signInWithPassword({email,password});if(error)status('● '+friendlyError(error))}
-  async function signUp(){if(!client)return;const email=document.getElementById('syncEmail').value.trim(),password=document.getElementById('syncPassword').value,confirmation=document.getElementById('syncPasswordConfirm').value;if(!email||!password||!confirmation){toast('Informe o e-mail e preencha os dois campos de senha.');return}if(password.length<8){toast('Use uma senha com pelo menos 8 caracteres.');return}if(password!==confirmation){toast('As senhas não coincidem.');return}status('⏳ Criando conta…');const {data,error}=await client.auth.signUp({email,password});if(error){status('● '+friendlyError(error));return}if(!data.session)status('● Conta criada. Confirme o e-mail e depois entre.');}
+  async function signUp(){if(!client)return;const email=document.getElementById('syncEmail').value.trim(),password=document.getElementById('syncPassword').value,confirmation=document.getElementById('syncPasswordConfirm').value;if(!email||!password||!confirmation){toast('Informe o e-mail e preencha os dois campos de senha.');return}if(password.length<8){toast('Use uma senha com pelo menos 8 caracteres.');return}if(password!==confirmation){toast('As senhas não coincidem.');return}status('⏳ Criando conta…');const emailRedirectTo=window.location.origin+window.location.pathname+'#settings';const {data,error}=await client.auth.signUp({email,password,options:{emailRedirectTo}});if(error){status('● '+friendlyError(error));return}if(!data.session)status('● Conta criada. Confirme o e-mail e depois entre.');}
+  async function requestPasswordReset(){
+    if(!client){status('● Serviço de conta indisponível.');return}
+    const email=document.getElementById('syncEmail').value.trim();if(!email){status('● Informe seu e-mail no campo acima e tente novamente.');document.getElementById('syncEmail').focus();return}
+    status('⏳ Enviando o link de redefinição…');
+    const redirectTo=window.location.origin+window.location.pathname+'#settings';
+    const {error}=await client.auth.resetPasswordForEmail(email,{redirectTo});
+    if(error){status('● '+friendlyError(error));return}
+    status('☁ Se houver uma conta com esse e-mail, o link de redefinição chegará à caixa de entrada.');
+  }
+  async function updateRecoveredPassword(){
+    if(!client||!recoveryMode)return;
+    const password=document.getElementById('syncRecoveryPassword').value,confirmation=document.getElementById('syncRecoveryConfirm').value;
+    if(password.length<8){status('● Use pelo menos 8 caracteres na nova senha.');return}
+    if(password!==confirmation){status('● As senhas não coincidem.');return}
+    status('⏳ Atualizando a senha…');const {error}=await client.auth.updateUser({password});
+    if(error){status('● '+friendlyError(error));return}
+    recoveryMode=false;document.getElementById('syncRecoveryPassword').value='';document.getElementById('syncRecoveryConfirm').value='';showAuthState();status('☁ Nova senha salva. Sua conta está conectada.');
+  }
+  function cancelPasswordRecovery(){recoveryMode=false;showAuthState();status('● Recuperação cancelada.');}
+  function toggleRecoveryPasswordVisibility(button){const fields=['syncRecoveryPassword','syncRecoveryConfirm'].map(id=>document.getElementById(id)).filter(Boolean),show=fields.some(input=>input.type==='password');fields.forEach(input=>input.type=show?'text':'password');button.textContent=show?'🙈':'👁️';button.setAttribute('aria-label',show?'Ocultar senha':'Mostrar senha')}
   async function signOut(){if(client)await client.auth.signOut();tripId=null;isOwner=false;syncReady=false;showAuthState();status('● Dados neste aparelho')}
   async function activateSession(nextSession){session=nextSession;tripId=null;isOwner=false;syncReady=false;showAuthState();if(!session){status(configured?'● Entre para sincronizar':'● Configure o Supabase');return}
     status('⏳ Procurando viagem compartilhada…');
@@ -31,14 +51,14 @@
   async function inviteEditor(){if(!tripId||!isOwner)return;const email=document.getElementById('inviteEmail').value.trim().toLowerCase();if(!email){toast('Informe o e-mail usado pela sua esposa no cadastro.');return}if(email===session.user.email?.toLowerCase()){toast('Use outro e-mail, diferente do seu.');return}const {error}=await client.from('trip_members').insert({trip_id:tripId,invited_email:email,role:'editor'});if(error){status('● '+friendlyError(error));return}status('☁ Convite registrado. Ela deve criar a conta com esse e-mail e entrar no app.');toast('Convite enviado!')}
   function queueRemoteSave(){if(!syncReady||!tripId)return;localRevision++;if(!navigator.onLine){offlineDirty=true;return}clearTimeout(savingTimer);savingTimer=setTimeout(()=>{savingTimer=null;const revision=localRevision,snapshot=structuredClone(db);status('⏳ Sincronizando…');saveQueue=saveQueue.then(async()=>{if(!syncReady||!tripId)return;const {data,error}=await client.from('trip_data').upsert({trip_id:tripId,payload:snapshot,updated_at:new Date().toISOString()},{onConflict:'trip_id'}).select('updated_at').single();if(error){offlineDirty=true;status('● Salvamento online falhou: '+friendlyError(error));return}lastRemoteUpdatedAt=data?.updated_at||new Date().toISOString();if(revision===localRevision){offlineDirty=false;status('☁ Viagem sincronizada')}}).catch(e=>status('● '+friendlyError(e)))},650)}
   async function pullRemote(){if(!syncReady||!tripId||!navigator.onLine||savingTimer)return;const {data,error}=await client.from('trip_data').select('payload,updated_at').eq('trip_id',tripId).maybeSingle();if(error){status('● Falha ao atualizar: '+friendlyError(error));return}if(data?.payload&&data.updated_at&&data.updated_at>lastRemoteUpdatedAt){db={...structuredClone(empty),...data.payload,settings:{...empty.settings,...(data.payload.settings||{})},dayCards:data.payload.dayCards||{},colorPalette:Array.isArray(data.payload.colorPalette)?data.payload.colorPalette:[],airfare:normalizeAirfare(data.payload.airfare)};localStorage.setItem(KEY,JSON.stringify(db));lastRemoteUpdatedAt=data.updated_at;render();status('☁ Atualizado com alterações compartilhadas')}}
-  window.syncSignIn=signIn;window.syncSignUp=signUp;window.syncSignOut=signOut;window.createSharedTrip=createSharedTrip;window.inviteEditor=inviteEditor;window.queueRemoteSave=queueRemoteSave;
+  window.syncSignIn=signIn;window.syncSignUp=signUp;window.syncRequestPasswordReset=requestPasswordReset;window.syncUpdateRecoveredPassword=updateRecoveredPassword;window.syncCancelPasswordRecovery=cancelPasswordRecovery;window.toggleRecoveryPasswordVisibility=toggleRecoveryPasswordVisibility;window.syncSignOut=signOut;window.createSharedTrip=createSharedTrip;window.inviteEditor=inviteEditor;window.queueRemoteSave=queueRemoteSave;
   window.addEventListener('online',()=>{if(session&&syncReady){if(offlineDirty){status('⏳ Conexão restaurada; enviando alterações locais…');queueRemoteSave()}else pullRemote()}});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)pullRemote()});setInterval(pullRemote,20000);
   if(!configured){status('● Sincronização não configurada neste site');const auth=document.getElementById('syncAuth'),help=document.getElementById('syncSetupHelp');if(auth)auth.hidden=true;if(help)help.hidden=false;return}
   if(!window.supabase?.createClient){status('● Não foi possível carregar o cliente Supabase. Confira a conexão.');return}
   client=window.supabase.createClient(cfg.supabaseUrl,cfg.supabaseAnonKey);
   client.auth.getSession().then(({data,error})=>{if(error)status('● '+friendlyError(error));else activateSession(data.session)});
-  client.auth.onAuthStateChange((_event,nextSession)=>{if(nextSession?.user.id!==session?.user.id||!nextSession)activateSession(nextSession)});
+  client.auth.onAuthStateChange((event,nextSession)=>{if(event==='PASSWORD_RECOVERY'){recoveryMode=true;session=nextSession;showAuthState();status('● Crie uma nova senha para sua conta.');activateSession(nextSession);return}if(nextSession?.user.id!==session?.user.id||!nextSession)activateSession(nextSession)});
 })();
 
 
