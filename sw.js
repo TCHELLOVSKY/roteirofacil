@@ -1,4 +1,4 @@
-const CACHE='roteirofacilv2-marco56-recuperacao-senha';
+const CACHE='roteirofacilv2-marco57-config-supabase';
 const FILES=['./','./index.html','./manifest.json','./icon.svg','./config.js','./sync.js','./gramadoflix.css','./gramadoflix-cards.js','./gramadoflix.js','./roteirofacil-seed.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(path=>new Request(path,{cache:'reload'})))));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE&&k!=='gramadoflix-v28').map(k=>caches.delete(k)))));self.clients.claim()});
